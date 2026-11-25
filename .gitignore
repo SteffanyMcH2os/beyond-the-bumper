@@ -1,0 +1,27 @@
+# Python virtual environments
+.venv/
+venv/
+.venv-check/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary checkpoints
+.ipynb_checkpoints/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+.pgpass
+pgpass.conf
+
+# Include only the current project outputs.
+results/*
+!results/cleaned_data.csv
+!results/overall_summary.csv
+!results/locality_summary.csv
+
+# Accidental export in the project root
+results.overall_summary.csv

@@ -1,0 +1,2 @@
+nm_type,n_lighted,n_unlighted,severe_lighted,severe_unlighted,lighted_pct,unlighted_pct,difference_percent,lower_ci_percent,upper_ci_percent,chi2_stat,min_expected,test_method,p_value,dof,status
+Pedestrian,9222,9047,2153,3501,23.34634569507699,38.697910909693825,15.351565214616834,14.024223381568959,16.671704122576884,503.6243834324534,2799.9199737259837,Pearson chi-squared test,1.5466186756652255e-111,1,Calculated
