@@ -195,7 +195,7 @@ Queries can be found in `sql/analysis_queries.sql` that summarize pedestrian inj
 
 ## Tableau Dashboard
 
-![Beyond the Bumper Dashboard](<Tableau\Beyond the Bumper.png>)
+![Beyond the Bumper Dashboard](<Tableau/Beyond the Bumper.png>)
 
 [Explore the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/steffany.bradmon.mcwaters/viz/BeyondTheBumper/BeyondtheBumper)
 
