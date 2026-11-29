@@ -13,8 +13,8 @@ This project includes an explanatory Jupyter notebook, a repeatable Python comma
 Among reported nighttime crashes involving a pedestrian as the primary involved non-motorist, does the percentage of fatal or suspected serious injuries differ between lighted and unlighted roadways?
 
 ## Hypotheses
-**Null hypothesis (H<sub>0<\sub>):** The proportion of fatal or suspected serious injuries is the same for both lighted and unlighted roadways among reported nighttime crashes involving a pedestrian as the primary non-motorist.  
-**Alternative hypothesis (H<sub>1<\sub>):** The proportions are not the same.
+**Null hypothesis (H<sub>0):** The proportion of fatal or suspected serious injuries is the same for both lighted and unlighted roadways among reported nighttime crashes involving a pedestrian as the primary non-motorist.  
+**Alternative hypothesis (H<sub>1):** The proportions are not the same.
 
 The significance level is α = 0.05.
 
